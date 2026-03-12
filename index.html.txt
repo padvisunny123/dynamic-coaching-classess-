@@ -1,0 +1,185 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+<title>Dynamic Coaching Classes</title>
+
+
+<style>
+
+
+body{
+font-family: Arial;
+margin:0;
+background:#f4f4f4;
+}
+
+
+header{
+background:#0a1f44;
+color:white;
+text-align:center;
+padding:30px;
+}
+
+
+nav{
+background:#162b5c;
+padding:10px;
+text-align:center;
+}
+
+
+nav a{
+color:white;
+margin:15px;
+text-decoration:none;
+font-weight:bold;
+}
+
+
+.hero{
+background:linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.6)),
+url('https://images.unsplash.com/photo-1523240795612-9a054b0db644');
+background-size:cover;
+color:white;
+text-align:center;
+padding:80px 20px;
+}
+
+
+section{
+padding:40px;
+}
+
+
+.courses{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+
+.card{
+background:white;
+padding:20px;
+border-radius:10px;
+box-shadow:0 0 10px rgba(0,0,0,0.1);
+text-align:center;
+}
+
+
+button{
+background:#ff4d00;
+color:white;
+padding:10px 20px;
+border:none;
+border-radius:5px;
+cursor:pointer;
+}
+
+
+footer{
+background:#0a1f44;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+
+</style>
+</head>
+
+
+<body>
+
+
+<header>
+<h1>Dynamic Coaching Classes</h1>
+<p>We Make Your Career by Quality Education</p>
+</header>
+
+
+<nav>
+<a href="#">Home</a>
+<a href="#">Courses</a>
+<a href="#">About</a>
+<a href="#">Contact</a>
+</nav>
+
+
+<div class="hero">
+<h2>Advance Regular Batches</h2>
+<p>Best Coaching for Board & Competitive Exams</p>
+<button>Join Now</button>
+</div>
+
+
+<section>
+
+
+<h2 style="text-align:center">Our Courses</h2>
+
+
+<div class="courses">
+
+
+<div class="card">
+<h3>12th Maths & Physics</h3>
+<p>Batch Start: 1 February</p>
+</div>
+
+
+<div class="card">
+<h3>NEET / MHT-CET / JEE</h3>
+<p>Crash Course Start: 1 March</p>
+</div>
+
+
+<div class="card">
+<h3>11th Maths & Physics</h3>
+<p>Batch Start: 1 April</p>
+</div>
+
+
+<div class="card">
+<h3>10th Vacation + Regular</h3>
+<p>Batch Start: 1 April</p>
+</div>
+
+
+</div>
+
+
+</section>
+
+
+<section>
+
+
+<h2 style="text-align:center">Contact Us</h2>
+
+
+<p style="text-align:center">
+📍 Dynamic Coaching Classes <br>
+📞 Phone: +91 XXXXX XXXXX <br>
+📧 Email: dynamiccoaching@gmail.com
+</p>
+
+
+<p style="text-align:center">
+<a href="https://wa.me/91XXXXXXXXXX">
+<button>Contact on WhatsApp</button>
+</a>
+</p>
+
+
+</section>
+
+
+<footer>
+<p>© 2026 Dynamic Coaching Classes</p>
+</footer>
+
+
+</body>
+</html>
